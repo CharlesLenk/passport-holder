@@ -1,8 +1,8 @@
 include <openscad-utilities/common.scad>
 
-passport_length = 127.2;
-passport_depth = 4.8;
-passport_width = 89.2;
+passport_length = 127;
+passport_depth = 5;
+passport_width = 89;
 
 wall_width = 0.9;
 
