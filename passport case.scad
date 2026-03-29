@@ -11,10 +11,9 @@ depth = passport_depth + 2 * wall_width;
 width = passport_width + wall_width;
 
 edge_d = 1.2;
-notch_d = 30;
-notch_edge_r = 5;
-notch_width = 30;
-notch_depth = 20;
+notch_edge_r = 4 + edge_d/2;
+notch_width = 30 + edge_d;
+notch_depth = 20 + edge_d/2;
 
 passport_case();
 
