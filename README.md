@@ -8,19 +8,23 @@ A minimalist passport holder.
 
 ## Printing
 
-This model is designed to be printed in PLA using a standard consumer grade FDM printer with a 0.4mm nozzle and 0.2mm layer height.
+This model is designed to be printed in PLA using a standard consumer grade FDM printer with a 0.4mm nozzle and 0.2mm
+layer height.
 
-The model should print without supports, but requires good bed adhesion. Supports can be used to stop the model from tipping and detaching from the print bed.
+PLA works well for this model and most types are flexible enough to flex instead of crack under regular pressure.
+
+The passport holder should print without supports, but requires good bed adhesion. Supports can be used if needed to
+stop the model from tipping and detaching from the print bed.
 
 ## Dimensions
 
-The holder is not much larger than a standard passport and measures 129mm x 91mm x 7mm (L x W x D).
+The holder is slightly larger than a standard passport and measures 129mm x 91mm x 7mm (L x W x D).
 
 ## Models in this Project
 
 |Image|Name|File|Description|
 |-|-|-|-|
-|![](images/model_image.jpg)|`passport_case`|`passport code.scad`|The passport case.|
+|![](images/model_image.jpg)|`passport_case`|`passport case.scad`|The passport holder.|
 
 # Project Setup for Local Editing
 
