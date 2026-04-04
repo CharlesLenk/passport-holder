@@ -1,6 +1,6 @@
 include <openscad-utilities/common.scad>
 
-passport_length = 127;
+passport_length = 126;
 passport_depth = 5;
 passport_width = 89;
 
@@ -12,8 +12,8 @@ width = passport_width + wall_width;
 
 edge_d = 1.2;
 notch_edge_r = 4 + edge_d/2;
-notch_width = 30 + edge_d;
-notch_depth = 20 + edge_d/2;
+notch_width = 25 + edge_d;
+notch_depth = 25 + edge_d/2;
 
 passport_case();
 
