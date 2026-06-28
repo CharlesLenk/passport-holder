@@ -4,7 +4,7 @@ A minimalist passport holder.
 
 |||
 |-|-|
-|![](images/image.jpg)|![](images/image.jpg)|
+|![](images/holder.jpg)|![](images/holder_empty.jpg)|
 
 ## Printing
 
