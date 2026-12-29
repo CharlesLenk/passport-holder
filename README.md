@@ -6,7 +6,7 @@ and links to model files, see it on my website:
 
 |||
 |-|-|
-|![](images/holder.jpg)|![](images/holder_empty.jpg)|
+|![](images/holder.webp)|![](images/holder_empty.webp)|
 
 ## Printing
 
@@ -23,7 +23,7 @@ The holder is slightly larger than a standard passport and measures 129mm x 91mm
 
 |Image|Name|File|Description|
 |-|-|-|-|
-|![](images/model_image.png)|`passport_case`|`passport case.scad`|The passport holder.|
+|![](images/model_image.webp)|`passport_case`|`passport case.scad`|The passport holder.|
 
 # Project Setup for Local Editing
 
